@@ -1,6 +1,6 @@
 import { useState } from 'react';
-import { Display } from './components/Display.js';
-import { Button } from './components/Button.js';
+import Display from './components/Display.js';
+import Button from './components/Button.js';
 import './App.css';
 
 function App() {
