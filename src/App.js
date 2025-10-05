@@ -14,6 +14,15 @@ function App() {
       setInput("");
   };
 
+  const handleCalculate = () => {
+    try {
+        const res = eval(input);
+        setInput(res.toString());
+    } catch {
+        setInput("Error");
+    }
+  };
+
   return (
     <div className="calculator">
       <Display value={input}/>
@@ -32,7 +41,7 @@ function App() {
         <Button label="*" onClick={handleClick}/>
         <Button label="C" onClick={handleClear}/>
         <Button label="0" onClick={handleClick}/>
-        <Button label="=" onClick={}/>
+        <Button label="=" onClick={handleCalculate}/>
         <Button label="/" onClick={handleClick}/>
       </div>
     </div>
