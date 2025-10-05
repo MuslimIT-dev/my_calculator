@@ -10,6 +10,10 @@ function App() {
       setInput(input + value);
   };
 
+  const handleClear = () => {
+      setInput("");
+  };
+
   return (
     <div className="calculator">
       <Display value={input}/>
@@ -26,7 +30,7 @@ function App() {
         <Button label="8" onClick={handleClick}/>
         <Button label="9" onClick={handleClick}/>
         <Button label="*" onClick={handleClick}/>
-        <Button label="C" onClick={}/>
+        <Button label="C" onClick={handleClear}/>
         <Button label="0" onClick={handleClick}/>
         <Button label="=" onClick={}/>
         <Button label="/" onClick={handleClick}/>
